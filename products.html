@@ -53,19 +53,26 @@
           <div class="planner-heading">
             <div>
               <p class="eyebrow">From the counter</p>
-              <h2 id="planner-title">Your pickup list</h2>
+              <h2 id="planner-title">Your bakery bag</h2>
             </div>
             <img class="stamp" src="media/seal.svg" width="72" height="72" alt="">
           </div>
-          <p class="note">Choose quantities to bring your list to the request form.</p>
+          <p class="note">What can we set aside for you? Choose your favorites below.</p>
           <ul id="choices"></ul>
           <div class="subtotal" aria-live="polite" aria-atomic="true">
             <span>Estimated total</span>
             <strong id="total">$0</strong>
           </div>
+          <div id="box-tip" hidden>
+            <div role="status">
+              <strong id="tip-title"></strong>
+              <p id="tip-detail" class="note"></p>
+            </div>
+            <button type="button" id="box-swap">Box up six</button>
+          </div>
           <div class="actions">
-            <a class="button" href="contact.html#request">Request pickup</a>
-            <button type="button" class="cancel" id="clear-list">Clear list</button>
+            <a class="button" href="contact.html#request">Plan my pickup</a>
+            <button type="button" class="cancel" id="clear-list">Empty bag</button>
           </div>
           <p class="note" id="save-status" role="status"></p>
         </section>

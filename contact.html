@@ -60,16 +60,20 @@
       </div>
       <section class="order" id="request">
         <h2>Questions and pickup requests</h2>
-        <p>Try the form with sample details. It checks your entries without sending
-          an order or collecting payment.</p>
+        <p>Make a note to show at the counter. The bakery will confirm
+          availability and price in person.</p>
         <div id="saved-list" hidden>
-          <h3>Saved pickup list</h3>
+          <h3>Your bakery bag</h3>
           <ul></ul>
-          <a href="products.html#planner">Edit quantities</a>
+          <a href="products.html#planner">Edit my bag</a>
         </div>
-        <p role="status" id="result"></p>
+        <div id="result" hidden tabindex="-1">
+          <h3></h3>
+          <p id="summary"></p>
+          <p class="note">Show this note at the counter. Nothing has been sent to the bakery.</p>
+        </div>
         <button class="button" commandfor="inquiry" command="show-modal">
-          Open request form
+          <span>Prepare my note</span>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M3 12h17m-6-6 6 6-6 6"/>
           </svg>
@@ -80,8 +84,8 @@
     <dialog id="inquiry" aria-labelledby="request-title">
       <form method="dialog">
         <div class="form-body">
-          <h2 id="request-title">Bakery request</h2>
-          <p class="note">Sample form only. Your details stay in this browser.</p>
+          <h2 id="request-title">A note for the baker</h2>
+          <p class="note">Review your pickup details or write a question. Your note stays on this device.</p>
           <fieldset>
             <legend>Contact details</legend>
             <div class="fields">
@@ -119,7 +123,7 @@
           </fieldset>
         </div>
         <div class="actions">
-          <button class="button" type="submit">Check request</button>
+          <button class="button" type="submit">Review my note</button>
           <button class="cancel" type="submit" formnovalidate>Cancel</button>
         </div>
       </form>

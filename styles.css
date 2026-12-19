@@ -339,10 +339,46 @@ footer a:hover { color: var(--wheat); }
 .error { display: block; font-size: .875rem; }
 [aria-invalid="true"] { border: 2px solid var(--brick); }
 @media (max-width: 23rem) {
-  #choices li { flex-wrap: wrap; }
+  #choices li { flex-direction: column; align-items: flex-start; }
   .stamp { display: none; }
 }
 @media (min-width: 52rem) {
   #planner { flex: 1.18; order: 0; }
   .menu { align-items: center; }
 }
+
+/* A counter suggestion keeps the choice with the customer. */
+#box-tip:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+  padding: 1rem;
+  margin: .7rem 0 1rem;
+  border-radius: .85rem;
+  background: var(--wheat);
+}
+#box-tip strong { font: bold 1.17rem Georgia, serif; }
+#box-swap {
+  padding: .5rem .9rem;
+  min-height: 44px;
+  background: var(--cream);
+  border: 1px solid var(--brick);
+  color: var(--brick);
+  border-radius: 2rem;
+  font-size: .875rem;
+  font-weight: bold;
+}
+#box-swap:hover { background: var(--cocoa); color: var(--cream); }
+#result:not([hidden]) {
+  background: var(--cream);
+  color: var(--cocoa);
+  font-weight: normal;
+  padding: 1.25rem;
+  border-radius: .75rem;
+  overflow-wrap: anywhere;
+}
+#result h3 { font: bold 1.4rem Georgia, serif; margin: 0 0 .65rem; }
+#summary { white-space: pre-wrap; }
+#result .note { border-top: 1px solid var(--rule); padding-top: .75rem; }
