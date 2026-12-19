@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="media/bakery-logo_c.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Contact and Pickup | North Star Bakery</title>
+  <script src="pickup.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true"></span>
+      North Star Bakery
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Bakery Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="button pickup" href="contact.html#request">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 7h14l1 14H4L5 7Z M9 9V6a3 3 0 0 1 6 0v3"/>
+      </svg>
+      Preorder
+    </a>
+  </header>
+  <main id="main">
+    <div class="wrap inner split contact">
+      <div>
+        <p class="eyebrow">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" stroke="none" d="M12 0q1.6 10.4 12 12-10.4 1.6-12 12Q10.4 13.6 0 12 10.4 10.4 12 0Z"/>
+          </svg>
+          Visit us
+        </p>
+        <h1>Contact and<br><em>preorders</em></h1>
+        <p class="detail">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/>
+          </svg>
+          18 Mill Street, Linden Falls, MN
+        </p>
+        <p class="detail">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>
+          </svg>
+          Tuesday–Saturday, 7 a.m. to 3 p.m.
+        </p>
+        <h2>Planning a pickup?</h2>
+        <p>Include your pickup date and quantities. For a cake, tell us
+          how many people you’re serving and allow three baking days.</p>
+        <p>We close Sunday and Monday. A pickup request needs confirmation
+          from the bakery before you visit.</p>
+      </div>
+      <section class="order" id="request">
+        <h2>Questions and pickup requests</h2>
+        <p>Try the form with sample details. It checks your entries without sending
+          an order or collecting payment.</p>
+        <div id="saved-list" hidden>
+          <h3>Saved pickup list</h3>
+          <ul></ul>
+          <a href="products.html#planner">Edit quantities</a>
+        </div>
+        <p role="status" id="result"></p>
+        <button class="button" commandfor="inquiry" command="show-modal">
+          Open request form
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12h17m-6-6 6 6-6 6"/>
+          </svg>
+        </button>
+      </section>
+    </div>
+
+    <dialog id="inquiry" aria-labelledby="request-title">
+      <form method="dialog">
+        <div class="form-body">
+          <h2 id="request-title">Bakery request</h2>
+          <p class="note">Sample form only. Your details stay in this browser.</p>
+          <fieldset>
+            <legend>Contact details</legend>
+            <div class="fields">
+              <div>
+                <label for="name">Name (required)</label>
+                <input id="name" name="name" autocomplete="name"
+                  required pattern=".*\S.*" title="Use more than spaces">
+              </div>
+              <div>
+                <label for="email">Email (required)</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>How can we help?</legend>
+            <div class="fields">
+              <div>
+                <label for="kind">Request type (required)</label>
+                <select id="kind" name="kind" required>
+                  <option value="">Choose a request</option>
+                  <option>Preorder</option>
+                  <option>General question</option>
+                </select>
+              </div>
+              <div>
+                <label for="day">Pickup date for preorders</label>
+                <input type="date" id="day" name="pickup">
+              </div>
+            </div>
+            <label for="items">Items or question (required)</label>
+            <textarea id="items" name="items" required></textarea>
+            <label for="notes">Allergy notes (optional)</label>
+            <textarea id="notes" name="notes" maxlength="300"></textarea>
+          </fieldset>
+        </div>
+        <div class="actions">
+          <button class="button" type="submit">Check request</button>
+          <button class="cancel" type="submit" formnovalidate>Cancel</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="index.html">North Star Bakery</a>
+      <span>18 Mill Street, Linden Falls, MN</span>
+      <span>Tue–Sat · 7 a.m. to 3 p.m.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="media/bakery-logo_c.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Breads and Sweets | North Star Bakery</title>
+  <script src="pickup.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true"></span>
+      North Star Bakery
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Bakery Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="button pickup" href="contact.html#request">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 7h14l1 14H4L5 7Z M9 9V6a3 3 0 0 1 6 0v3"/>
+      </svg>
+      Preorder
+    </a>
+  </header>
+  <main id="main">
+    <div class="wrap inner">
+      <div class="heading">
+        <p class="eyebrow">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" stroke="none" d="M12 0q1.6 10.4 12 12-10.4 1.6-12 12Q10.4 13.6 0 12 10.4 10.4 12 0Z"/>
+          </svg>
+          Bakery menu
+        </p>
+        <h1>Breads and <em>sweets</em></h1>
+        <p>Choose something for the walk home or plan a spread for a crowd.</p>
+      </div>
+      <div class="split menu">
+        <figure>
+          <img src="media/bakery-signature-loaf_c.png" width="1200" height="1200"
+            alt="Round, flour-dusted loaf with a deep split in its crust">
+          <figcaption>Our $8 Signature Loaf ferments overnight.
+            Try a thick slice toasted with salted butter.</figcaption>
+        </figure>
+        <section id="planner" aria-labelledby="planner-title" hidden>
+          <div class="planner-heading">
+            <div>
+              <p class="eyebrow">From the counter</p>
+              <h2 id="planner-title">Your pickup list</h2>
+            </div>
+            <img class="stamp" src="media/seal.svg" width="72" height="72" alt="">
+          </div>
+          <p class="note">Choose quantities to bring your list to the request form.</p>
+          <ul id="choices"></ul>
+          <div class="subtotal" aria-live="polite" aria-atomic="true">
+            <span>Estimated total</span>
+            <strong id="total">$0</strong>
+          </div>
+          <div class="actions">
+            <a class="button" href="contact.html#request">Request pickup</a>
+            <button type="button" class="cancel" id="clear-list">Clear list</button>
+          </div>
+          <p class="note" id="save-status" role="status"></p>
+        </section>
+      </div>
+      <div class="listing">
+        <section>
+          <h2>Breads <span>$6–$10</span></h2>
+          <p>Our soft oat bread makes a good sandwich, and our seeded rye pairs
+            well with soup. For a crisp crust, try the Signature Loaf.</p>
+        </section>
+        <section>
+          <h2>Pastries and cookies <span>$3–$5</span></h2>
+          <p>Choose a brown butter chocolate chip cookie or an apple turnover
+            folded around cinnamon-spiced fruit. This week, six cookies are $16.</p>
+        </section>
+        <section>
+          <h2>Celebration cakes <span>$32–$68</span></h2>
+          <p>Our cakes serve 6 to 16. Choose vanilla with berry jam or chocolate
+            with dark ganache. Please allow three baking days and tell us your guest count.</p>
+        </section>
+        <a class="button" href="contact.html#request">
+          Request pickup
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12h17m-6-6 6 6-6 6"/>
+          </svg>
+        </a>
+        <p class="note">We confirm availability and price before you pay at the shop.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="index.html">North Star Bakery</a>
+      <span>18 Mill Street, Linden Falls, MN</span>
+      <span>Tue–Sat · 7 a.m. to 3 p.m.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="#993D25">
+  <defs>
+    <path id="top" d="M20 72a52 52 0 1 1 104 0"/>
+    <path id="bottom" d="M11 72a61 61 0 0 0 122 0"/>
+  </defs>
+  <circle cx="72" cy="72" r="71" fill="#F5DBAE"/>
+  <g fill="none" stroke="#993D25">
+    <circle cx="72" cy="72" r="66"/>
+    <circle cx="72" cy="72" r="45"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2.4">
+    <text><textPath href="#top" startOffset="50%">SMALL BATCH</textPath></text>
+    <text><textPath href="#bottom" startOffset="50%">BAKED FRESH</textPath></text>
+  </g>
+  <path d="m16 65 2 5 5 2-5 2-2 5-2-5-5-2 5-2zm112 0 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+  <g fill="none" stroke="#993D25" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 83c-1-20 18-29 32-29s32 10 30 29c-2 7-15 10-32 10s-28-3-30-10ZM42 83q31 8 60 0"/>
+    <path d="M50 74q5-15 16-19-4 14-16 19Zm18-2q3-12 13-17-2 12-13 17Zm17 2q1-9 6-13 1 7-6 13ZM72 39v8m-16-4 4 6m28-6-4 6"/>
+    <path d="M52 80h.3m6-4h.3m17 3h.3m18-2h.3m-11 4h.3"/>
+  </g>
+</svg>
